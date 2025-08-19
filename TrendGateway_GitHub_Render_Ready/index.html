@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ТрендГейт</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📈 ТрендГейт</h1>
+    <select id="platformSelect">
+      <option value="youtube">YouTube</option>
+      <option value="ytshorts">YouTube Shorts</option>
+      <option value="tiktok">TikTok</option>
+    </select>
+    <button onclick="showAds()">Узнать тренд</button>
+    <div id="adContainer" class="hidden">
+      <p>📺 Реклама <span id="adStep">1</span> из 2...</p>
+      <video id="adVideo" controls autoplay muted>
+        <source src="ad1.mp4" type="video/mp4" />
+      </video>
+      <button onclick="nextAd()">Следующая реклама</button>
+    </div>
+    <div id="trendContainer" class="hidden">
+      <h2>🔥 Трендовое видео:</h2>
+      <div id="trendVideo"></div>
+    </div>
+    <div class="banners">
+      <img src="https://via.placeholder.com/200x100?text=Ad1" class="ad-banner" />
+      <img src="https://via.placeholder.com/200x100?text=Ad2" class="ad-banner" />
+      <img src="https://via.placeholder.com/200x100?text=Ad3" class="ad-banner" />
+      <img src="https://via.placeholder.com/200x100?text=Ad4" class="ad-banner" />
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

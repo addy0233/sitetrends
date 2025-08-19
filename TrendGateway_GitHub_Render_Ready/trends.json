@@ -1,0 +1,11 @@
+{
+  "youtube": [
+    { "title": "AI Battle", "video_url": "https://www.youtube.com/watch?v=abc123" }
+  ],
+  "ytshorts": [
+    { "title": "Crazy shot", "video_url": "https://www.youtube.com/watch?v=short123" }
+  ],
+  "tiktok": [
+    { "title": "Dance trend", "video_url": "https://www.tiktok.com/@user/video/987654321" }
+  ]
+}
